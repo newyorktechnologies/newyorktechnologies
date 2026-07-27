@@ -3,6 +3,7 @@ import { NavLink, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV_ITEMS } from "../data/content.js";
+import logo from "../images/logo_g.png";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -28,13 +29,17 @@ export default function Navbar() {
     >
       <div className="max-w-[1180px] mx-auto px-6 py-4 flex items-center justify-between">
         <NavLink to="/" onClick={closeAndScroll} className="flex items-center gap-2.5 font-display font-bold text-[19px] text-ink">
-          <span className="relative w-[34px] h-[34px] rounded-[9px] bg-gradient-to-br from-primary to-secondary flex-shrink-0 animate-pulseRing" />
-          <span className="leading-tight">
+          <img
+            src={logo}
+            alt="New York Technologies"
+            className="w-[60px] h-auto object-contain flex-shrink-0"
+          />
+          {/* <span className="leading-tight">
             NewYork Technologies
             <span className="block font-sans font-medium text-[10.5px] tracking-[0.16em] uppercase text-secondary mt-0.5">
               Automate · Innovate · Grow
             </span>
-          </span>
+          </span> */}
         </NavLink>
 
         <div className="hidden md:flex items-center gap-8">
