@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-navy text-ink font-sans antialiased;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+  background-attachment: fixed;
+}
+h1,h2,h3,h4 { @apply font-display text-ink; letter-spacing: -0.02em; }
+::selection { background: rgba(255,106,0,0.35); color: #fff; }
+
+@layer utilities {
+  /* Signature "automation node network" motif */
+  .flow-line {
+    stroke: rgba(255,148,66,0.55);
+    stroke-width: 1.4;
+    fill: none;
+    stroke-dasharray: 6 8;
+    animation: flowDash 3.2s linear infinite;
+  }
+  @keyframes flowDash { to { stroke-dashoffset: -140; } }
+
+  .node-dot { animation: nodeFloat 5s ease-in-out infinite; }
+  @keyframes nodeFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+
+  .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+  @keyframes pulseDot { 0%,100% { opacity:.4; r:3; } 50% { opacity:1; r:5; } }
+
+  .text-balance { text-wrap: balance; }
+
+  .card-surface {
+    @apply bg-navy-2/70 backdrop-blur border border-line;
+  }
+}
