@@ -3,7 +3,7 @@ import { NavLink, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV_ITEMS } from "../data/content.js";
-import logo from "../images/logo_g.png";
+import logo from "../images/logo.png";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -32,7 +32,7 @@ export default function Navbar() {
           <img
             src={logo}
             alt="New York Technologies"
-            className="w-[60px] h-auto object-contain flex-shrink-0"
+            className="w-[84px] h-auto object-contain flex-shrink-0"
           />
           {/* <span className="leading-tight">
             NewYork Technologies

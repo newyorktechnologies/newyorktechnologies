@@ -70,7 +70,7 @@ export default function About() {
       <section className="py-[50px] px-6">
         <div className="max-w-[1180px] mx-auto">
           <SectionHead eyebrow="Founding Team" title="The people behind the platform" center />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-6">
             {TEAM.map((t, i) => (
               <Reveal key={t.name} delay={i * 90}>
                 <motion.div whileHover={{ y: -6 }} className="card-surface rounded-card p-8 text-center hover:border-primary/40 hover:shadow-glow-sm transition-all">

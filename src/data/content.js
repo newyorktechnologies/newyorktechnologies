@@ -71,10 +71,31 @@ export const WHY_US = [
 ];
 
 export const TEAM = [
-  { name: "Gokul", role: "Co-Founder", initials: "G", bio: "Technology enthusiast focused on software architecture and scalable solutions." },
-  { name: "Vinupriya", role: "Co-Founder", initials: "V", bio: "Software developer passionate about delivering high-quality business applications." },
-  { name: "Preetha", role: "Co-Founder", initials: "P", bio: "Focused on user experience, customer engagement, and solution delivery." },
-];
+  {
+    name: "Gokul",
+    role: "Web Developer",
+    initials: "G",
+    bio: "Specializes in developing responsive, scalable, and high-performance websites and web applications using modern technologies. Passionate about creating secure, SEO-friendly digital solutions that deliver exceptional user experiences and support business growth."
+  },
+  {
+    name: "Vinupriya",
+    role: "Mobile Application Developer",
+    initials: "V",
+    bio: "Experienced in designing and developing innovative Android and iOS applications with a focus on performance, usability, and security. Committed to delivering seamless mobile experiences that help businesses accelerate their digital transformation."
+  },
+  {
+    name: "Preetha",
+    role: "Web Developer",
+    initials: "P",
+    bio: "Focused on building modern, user-friendly, and responsive web applications with clean design and efficient functionality. Dedicated to delivering reliable, scalable, and SEO-optimized solutions tailored to business requirements."
+  },
+  {
+    name: "Naveen",
+    role: "Mobile Application Developer",
+    initials: "N",
+    bio: "Skilled in developing high-quality Android and iOS applications with intuitive interfaces and robust performance. Passionate about creating scalable mobile solutions that enhance user engagement and drive business success."
+  }
+]
 
 export const TARGET_AUDIENCE = [
   "Small Businesses", "Startups", "Educational Institutions", "Matrimony Platforms",
